@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salero</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ecd9b4'/%3E%3Cpath d='M22.8 8.8A7.1 7.1 0 1 0 11 15.8L12.2 16.5M9.2 23.2A7.1 7.1 0 1 0 21 16.2L19.8 15.5M16 9.8V22.2' fill='none' stroke='%236e3519' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-qnQGUaRF.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CBkwrxFg.css">
+<meta name="robots" content="noindex">
+  <meta name="lock" content="PFvwUiUGKZmwMFeF35xxhA== 600000 jjauDaS5l2TipuUlMeSdF+FwN5kyo25h1kkOU5njy0P31w==">
+</head>
+<body>
+  <canvas id="scene" aria-label="3D terrain around the house"></canvas>
+  <div id="status" role="status">Loading terrain…</div>
+  <form id="controls">
+    <div id="views"></div>
+    <div id="sliders">
+      <label><span>Season</span> <output id="month"></output>
+        <input id="season" type="range" min="0" max="12" step="0.05" value="4.65">
+      </label>
+      <label><span>Time of day</span> <output id="clock"></output>
+        <input id="time" type="range" min="5.5" max="23" step="0.1" value="15.8">
+      </label>
+    </div>
+  </form>
+  <form id="gate" hidden>
+    <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+    <p id="wrong" role="alert"></p>
+    <button>Open</button>
+  </form>
+</body>
+</html>
